@@ -1,0 +1,109 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  margin: 10px;
+  background-color: darkolivegreen;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+}
+
+nav {
+  margin: 20px;
+}
+
+
+ul {
+  display: flex;
+  gap: 1rem;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  border: 1px solid black;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+a:hover {
+  background-color: lightblue;
+}
+
+main {
+  margin: 30px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+/*==================================
+          CAROUSEL
+==================================*/
+
+.carousel-section{
+  text-align: center;
+}
+
+.carousel{
+  width: 600px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.carousel input{
+  display: none;
+}
+
+.slide{
+  width: 600px;
+  height: 400px;
+  object-fit: cover;
+}
+
+#slide1:checked ~ .slides{
+  transform: translateX(0);
+}
+
+#slide2:checked ~ .slides{
+  transform: translateX(-600px);
+}
+
+#slide3:checked ~ .slides{
+  transform: translateX(-1200px);
+}
+
+#slide4:checked ~ .slides{
+  transform: translateX(-1500px);
+}
+
+#slide4:checked ~ .slides{
+  transform: translateX(-1800px);
+}
+
+.buttons{
+  margin-top: 15px;
+}
+
+.buttons label{
+  border: 1px solid black;
+  padding: 8px 12px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.buttons label:hover{
+  background-color: lightblue;
+}

@@ -1,0 +1,1 @@
+alert("Bienvenido a la Historia de Merlin El Pato");
