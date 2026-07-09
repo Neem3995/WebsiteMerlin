@@ -1,0 +1,137 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  margin: 10px;
+  background-color: darkolivegreen;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+}
+
+nav {
+  margin: 20px;
+}
+
+
+ul {
+  display: flex;
+  gap: 1rem;
+}
+
+ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  border: 1px solid black;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+a:hover {
+  background-color: lightblue;
+}
+
+main {
+  margin: 30px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+/*==================================
+          CAROUSEL
+==================================*/
+
+.carousel-section {
+    text-align: center;
+}
+
+.carousel input {
+    display: none;
+}
+
+.slides {
+    margin-top: 20px;
+}
+
+.slide {
+    display: none;
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#slide1:checked ~ .slides img:nth-child(1) {
+    display: inline-block;
+}
+
+#slide2:checked ~ .slides img:nth-child(2) {
+    display: inline-block;
+}
+
+#slide3:checked ~ .slides img:nth-child(3) {
+    display: inline-block;
+}
+
+#slide4:checked ~ .slides img:nth-child(4) {
+    display: inline-block;
+}
+
+#slide5:checked ~ .slides img:nth-child(5) {
+    display: inline-block;
+}
+
+.buttons {
+    margin-top: 15px;
+}
+
+.buttons label {
+    border: 1px solid black;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buttons label:hover {
+    background-color: lightblue;
+}
+
+h1 {
+    animation: fadeIn 2s;
+}
+
+img {
+    animation: floatUp 3s infinite alternate;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-8px);
+    }
+}

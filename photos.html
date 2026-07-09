@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Photos</title>
+
+    <style>
+        h1 {
+            color: darkgreen;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Photos of Don Merlin</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Merlin</a></li>
+            <li><a href="./photos.html">Photos</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+    <section class="carousel-section">
+
+        <h2>El Merlin</h2>
+
+        <div class="carousel">
+
+            <input type="radio" name="slides" id="slide1" checked>
+            <input type="radio" name="slides" id="slide2">
+            <input type="radio" name="slides" id="slide3">
+            <input type="radio" name="slides" id="slide4">
+            <input type="radio" name="slides" id="slide5">
+
+            <div class="slides">
+
+                <img src="./images/celeb.png"
+                    alt="Don Merlin posing with a confident expression against a low light background"
+                    class="slide first">
+
+                <img src="./images/duckk.png"
+                    alt="A white duck wearing a green sports jersey and small shoes stands on pavement while people observe in a lively indoor scene"
+                    class="slide">
+
+                <img src="./images/happy.png"
+                    alt="Don Merlin looking joyful with a broad smile in a bright casual setting"
+                    class="slide">
+
+                <img src="./images/pimp.jpg"
+                    alt="Don Merlin dressed in bold accessories and a dramatic outfit, leaning with a self assured pose"
+                    class="slide">
+
+                <img src="./images/Step.jpg"
+                    alt="Don Merlin stepping down concrete stairs in an outdoor urban environment with a focused demeanor"
+                    class="slide">
+
+            </div>
+
+            <div class="buttons">
+
+                <label for="slide1">1</label>
+                <label for="slide2">2</label>
+                <label for="slide3">3</label>
+                <label for="slide4">4</label>
+                <label for="slide5">5</label>
+
+            </div>
+
+        </div>
+
+    </section>
+</main>
+    <section>
+        <h2>Merlin In Action</h2>
+        <img src="./images/Merlin.gif" alt="Merlin gif">
+    </section>
+    
+    <form>
+        <h3>Send Merlin a Message</h3>
+    
+        <label for="message">Message:</label>
+        <textarea id="message"></textarea>
+    
+        <button type="submit">Send</button>
+    </form>
+
+</body>
+</html>
